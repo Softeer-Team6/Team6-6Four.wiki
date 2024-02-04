@@ -174,6 +174,6 @@ assignees: ''
 |브랜치|역할|
 |------|---|
 |main|배포를 위한 브랜치|
-|dev|기능 통합을 위한 브랜치 <br> 01) dev -> main merge : create merge commit <br> 02) 충돌여부 확인 후 merge <br> 03) merge된 후 main -> develop fetch|
+|dev|기능 통합을 위한 브랜치 <br> 01) dev -> main merge : create merge commit <br> 02) 충돌여부 확인 후 merge <br> 03) merge된 후 main -> dev fetch|
 |직무/feat/기능 <br> `ex) be/feat/user-signin`|작업을 위한 브랜치 <br> - 새로운 기능 개발 또는 버그 수정 <br> - dev -> feat 분기 <br> - feat -> dev merge <br> - PR 후 코드리뷰를 받은 후 본인 브랜치는 본인이 merge <br> - merge된 후 feat 브랜치는 바로 삭제|
 |직무/hotfix/#이슈번호|배포된 버전에서 발생한 버그에 대해 긴급 수정하기 위한 브랜치 <br> main -> hotfix 분기|
