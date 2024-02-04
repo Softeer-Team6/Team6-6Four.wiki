@@ -39,7 +39,7 @@ Related to: #영향을 받는 이슈번호
 <h1> Issue Convention </h1>
 
 * MainFeature와 SubFeature로 나누어 이슈 발행
-* fix와 refactor와 관련하여 별도의 이슈 템플릿을 이용해 발행
+* fix와 refactor 관련하여 별도의 이슈 템플릿을 이용해 발행
 
 <h2> 01) MainFeature </h2> 
 
