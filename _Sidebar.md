@@ -1,0 +1,84 @@
+<h1> 🍀 Home </h1>
+
+<h1> 💻 Sources </h1>
+    <ul>
+        <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> 기획 📄</a></li>
+ <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> 디자인 🎨</a></li>
+ <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> ERD 📐</a></li>
+   </ul>
+
+<h1> 📍 Rules </h1>
+    <ul>
+        <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> 그라운드룰 🚥</a></li>
+ <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> 컨벤션 💡</a></li>
+    </ul>
+
+<h1> 🗂 Meetings </h1>
+    <details>
+        <summary>
+            1주차
+        </summary>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">01/31</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/01</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/02</a></li>
+        </ul>
+    </details>
+
+<h1> ☀ Scrums </h1>
+    <details>
+        <summary>
+            1주차
+        </summary>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">01/31</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/01</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/02</a></li>
+        </ul>
+    </details>
+ <details>
+        <summary>
+            2주차
+        </summary>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/05</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/06</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/07</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/08</a></li>
+        </ul>
+    </details>
+
+<h1> 🌙 Reviews </h1>
+    <details>
+        <summary>
+            1주차
+        </summary>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">01/31</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/01</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/02</a></li>
+        </ul>
+    </details>
+ <details>
+        <summary>
+            2주차
+        </summary>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/05</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/06</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/07</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/08</a></li>
+        </ul>
+    </details>
+
+***
+<h1> ✏ Tech Posts & Mini seminar </h1>
+<h2> ✨ [BE] </h2>
+ <ul>
+        
+   </ul>
+
+<h2> ✨ [AOS] </h2>
+ <ul>
+        
+   </ul>
