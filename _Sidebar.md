@@ -31,9 +31,9 @@
             1주차
         </summary>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">01/31</a></li>
-<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/01</a></li>
-<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/02</a></li>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0131_scrum">01/31</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0201_scrum">02/01</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0202_scrum">02/02</a></li>
         </ul>
     </details>
  <details>
