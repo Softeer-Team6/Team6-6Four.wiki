@@ -2,7 +2,7 @@
 
 <h1> 💻 Sources </h1>
     <ul>
-        <li><a href="https://fabulous-peach-01a.notion.site/404985747ce44eb682a848510b1f73e5?pvs=4"> 기획 📄</a></li>
+        <li><a href="https://www.notion.so/6four/415654aded534db6a2af73d42039bcfd?pvs=4"> 기획 📄</a></li>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> 디자인 🎨</a></li>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> ERD 📐</a></li>
    </ul>
