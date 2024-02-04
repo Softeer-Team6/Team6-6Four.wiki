@@ -3,7 +3,7 @@
 <h1> 💻 Sources </h1>
     <ul>
         <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 기획 📄</a></li>
- <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 디자인 🎨</a></li>
+ <li><a href="https://www.figma.com/file/oFf3iFzY8G3QBokW6ISa1c/design?type=design&node-id=211-3671&mode=design&t=YaHdHDDsDxZ17UDv-0"> 디자인 🎨</a></li>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> ERD 📐</a></li>
    </ul>
 
