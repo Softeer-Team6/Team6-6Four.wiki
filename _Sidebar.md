@@ -3,14 +3,14 @@
 <h1> 💻 Sources </h1>
     <ul>
         <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 기획 📄</a></li>
- <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> 디자인 🎨</a></li>
- <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> ERD 📐</a></li>
+ <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 디자인 🎨</a></li>
+ <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> ERD 📐</a></li>
    </ul>
 
 <h1> 📍 Rules </h1>
     <ul>
         <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/GroundRule"> 그라운드룰 🚥</a></li>
- <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four"> 컨벤션 💡</a></li>
+ <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 컨벤션 💡</a></li>
     </ul>
 
 <h1> 🗂 Meetings </h1>
