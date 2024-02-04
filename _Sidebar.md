@@ -10,7 +10,7 @@
 <h1> 📍 Rules </h1>
     <ul>
         <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/GroundRule"> 그라운드룰 🚥</a></li>
-<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 협업전략 📐</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/Collaboration-strategy-%F0%9F%93%90"> 협업전략 📐</a></li>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 컨벤션 💡</a></li>
     </ul>
 
