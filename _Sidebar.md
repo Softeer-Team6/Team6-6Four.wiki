@@ -42,7 +42,7 @@
             2주차
         </summary>
         <ul>
-            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/05</a></li>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0205_scrum">02/05</a></li>
 <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/06</a></li>
 <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/07</a></li>
 <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/08</a></li>
