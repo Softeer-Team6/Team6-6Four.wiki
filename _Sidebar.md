@@ -14,17 +14,8 @@
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 컨벤션 💡</a></li>
     </ul>
 
-<h1> 🗂 Meetings </h1>
-    <details>
-        <summary>
-            1주차
-        </summary>
-        <ul>
-            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">01/31</a></li>
-<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/01</a></li>
-<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/02</a></li>
-        </ul>
-    </details>
+<h1> 🗂 Sprint </h1>
+     <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 1주차 스프린트 🌱</a></li>
 
 <h1> ☀ Scrums </h1>
     <details>
