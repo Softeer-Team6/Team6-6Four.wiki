@@ -6,6 +6,8 @@
 > 기억보다는 기록으로 ! ✨  
 <br>
 
+<img width="400" alt="carbob_img" src="https://github.com/softeerbootcamp-3rd/Team6-6Four/assets/102938120/9b1961a7-47d7-44d8-bc33-19b1a42e24ff">
+
 ## 🧑‍💻 팀원 소개
 | [[AOS] 김성우](https://github.com/kimseongwooo)                | [[AOS,BE] 유승민](https://github.com/99winnmin)                                                | [[BE] 송예린](https://github.com/yeriinnn)                         | [[BE] 이대산](https://github.com/DSL2e)                         | 
 |---------------------------------------------------------|-------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------|
