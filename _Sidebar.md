@@ -15,7 +15,7 @@
     </ul>
 
 <h1> 🗂 Sprint </h1>
-     <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> 1주차 스프린트 🌱</a></li>
+     <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/sprint_week1"> 1주차 스프린트 🌱</a></li>
 
 <h1> ☀ Scrums </h1>
     <details>
