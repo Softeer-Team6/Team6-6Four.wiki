@@ -39,6 +39,17 @@
 <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0208_scrum">02/08</a></li>
         </ul>
     </details>
+<details>
+        <summary>
+            3주차
+        </summary>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0213_scrum">02/13</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0214_scrum">02/14</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0215_scrum">02/15</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0216_scrum">02/16</a></li>
+        </ul>
+    </details>
 
 <h1> 🌙 Reviews </h1>
     <details>
@@ -58,8 +69,19 @@
         <ul>
             <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0205_retrospective">02/05</a></li>
 <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0206_retrospective">02/06</a></li>
-<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/07</a></li>
-<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki">02/08</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0207_retrospective">02/07</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0208_retrospective">02/08</a></li>
+        </ul>
+    </details>
+ <details>
+        <summary>
+            3주차
+        </summary>
+        <ul>
+            <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0213_retrospective">02/13</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0214_retrospective">02/14</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0215_retrospective">02/15</a></li>
+<li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki/0216_retrospective">02/16</a></li>
         </ul>
     </details>
 
