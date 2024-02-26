@@ -137,6 +137,7 @@
  <ul>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [송예린] Spring Security 없이 회원가입/로그인을 구현하라고? </a></li>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [송예린] FCM을 이용해 Push 알림 구현 ! </a></li>
+ <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [송예린] 어 왔어? 충전 시작해보자 (feat.AWS SQS + IoT Device)  </a></li>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [유승민] 카밥에 N명이 동시에 예약을 시도한다면? - 1편 </a></li>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [유승민] 카밥에 N명이 동시에 예약을 시도한다면? - 2편 </a></li>
  <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [유승민] QR 만드는데 굳이 암호화를 해야하나요? </a></li>
