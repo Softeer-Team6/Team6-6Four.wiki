@@ -147,7 +147,7 @@
 <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [이대산] 공간 인덱스로 조회속도 40배 개선하기  </a></li>
    </ul>
 
-<h2> ✨ [AOS] </h2>
+<h2> ✨ [Android] </h2>
  <ul>
       <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [김성우] LiveData & Flow & StateFlow </a></li>
       <li><a href="https://github.com/softeerbootcamp-3rd/Team6-6Four/wiki"> [김성우] Jetpack Navigation </a></li>
